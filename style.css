@@ -1,0 +1,125 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, #361e3b, #1950cf);
+    color: #e5e7eb;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(44, 217, 21, 0.85);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #38bdf8;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #e5e7eb;
+    opacity: 0.85;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+    opacity: 1;
+}
+
+/* Sections */
+.section {
+    padding: 120px 40px 80px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Glass Effect */
+.glass {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+.glass h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.glass h2 {
+    font-weight: 400;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.glass h3 {
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.glass p {
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.6;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .nav-links {
+        display: none;
+    }
+}
