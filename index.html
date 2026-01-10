@@ -8,83 +8,113 @@
 </head>
 <body>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo">Junia</div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+<nav>
+    <div class="logo">Junia</div>
+    <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#stats">Impact</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
 
-    <!-- Home -->
-    <section id="home" class="section hero">
-        <div class="glass">
-            <h1>Junia</h1>
-            <h2>Assistant Professor – CSE</h2>
+<section id="home" class="section hero reveal">
+    <h1>Junia</h1>
+    <h2>Assistant Professor – Computer Science & Engineering</h2>
+    <p>
+        Government College of Engineering, Tirunelveli <br>
+        Teaching • Research • Innovation
+    </p>
+    <button onclick="goTo('about')">Discover More</button>
+</section>
+
+<section id="about" class="section reveal">
+    <div class="card">
+        <h3>Academic Profile</h3>
+        <p>
+            I am an Assistant Professor with 4+ years of academic experience,
+            actively involved in undergraduate teaching, curriculum development,
+            and research mentoring. My academic interests span across
+            Machine Learning, Data Analytics, and Intelligent Systems.
+        </p>
+        <p>
+            I strongly believe in blending theoretical foundations with practical
+            problem-solving to prepare students for real-world challenges.
+        </p>
+    </div>
+</section>
+
+<section id="research" class="section reveal">
+    <h3 class="section-title">Research & Teaching Highlights</h3>
+    <div class="grid">
+        <div class="card hover-card">
+            <h4>Research Interests</h4>
             <p>
-                Government College of Engineering, Tirunelveli<br>
-                Teaching • Research • Mentoring
+                Artificial Intelligence<br>
+                Machine Learning<br>
+                Bioinformatics<br>
+                Data Mining
             </p>
         </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section">
-        <div class="container">
-            <div class="glass">
-                <h3>About Me</h3>
-                <p>
-                    I am an Assistant Professor in the Computer Science and Engineering
-                    department with 4 years of experience in teaching and academic work.
-                    My focus areas include computer science fundamentals, research guidance,
-                    and student development.
-                </p>
-            </div>
+        <div class="card hover-card">
+            <h4>Courses Taught</h4>
+            <p>
+                Data Structures<br>
+                Python Programming<br>
+                Machine Learning<br>
+                Database Systems
+            </p>
         </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience" class="section">
-        <div class="container grid">
-            <div class="glass">
-                <h3>Designation</h3>
-                <p>Assistant Professor<br>CSE Department</p>
-            </div>
-
-            <div class="glass">
-                <h3>Experience</h3>
-                <p>4 Years<br>Government College of Engineering, Tirunelveli</p>
-            </div>
-
-            <div class="glass">
-                <h3>Expertise</h3>
-                <p>
-                    Programming<br>
-                    Machine Learning<br>
-                    Research Supervision
-                </p>
-            </div>
+        <div class="card hover-card">
+            <h4>Academic Contributions</h4>
+            <p>
+                6 Journal Publications<br>
+                10+ Conference Papers<br>
+                2 Funded Projects (Ongoing)
+            </p>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Contact -->
-    <section id="contact" class="section">
-        <div class="container">
-            <div class="glass">
-                <h3>Contact</h3>
-                <p>Email: junia@gmail.com</p>
-                <p>Phone: 98********</p>
-            </div>
+<section id="stats" class="section reveal">
+    <h3 class="section-title">Academic Impact</h3>
+    <div class="stats">
+        <div class="stat">
+            <span data-count="4">0</span>
+            <p>Years Experience</p>
         </div>
-    </section>
+        <div class="stat">
+            <span data-count="120">0</span>
+            <p>Students Mentored</p>
+        </div>
+        <div class="stat">
+            <span data-count="18">0</span>
+            <p>Publications</p>
+        </div>
+        <div class="stat">
+            <span data-count="25">0</span>
+            <p>Workshops Conducted</p>
+        </div>
+    </div>
+</section>
 
-    <footer>
-        © 2026 Junia | Academic Portfolio
-    </footer>
+<section id="contact" class="section reveal">
+    <div class="card">
+        <h3>Contact Information</h3>
+        <p>Email: junia@gmail.com</p>
+        <p>Phone: 98********</p>
+        <p>
+            Open to academic collaborations, research guidance,
+            and interdisciplinary projects.
+        </p>
+    </div>
+</section>
 
-    <script src="script.js"></script>
+<footer>
+    © 2026 Junia | Interactive Academic Portfolio
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
