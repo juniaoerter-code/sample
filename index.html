@@ -2,54 +2,201 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Bell Pins Hospital</title>
+    <title>Junia | Assistant Professor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <style>
+        /* ---------- Global Styles ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #2c2f33, #3a3f45);
+            color: #f5f5f5;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ---------- Glass Card ---------- */
+        .glass {
+            background: rgba(157, 10, 10, 0.829);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+        }
+
+        /* ---------- Layout ---------- */
+        header {
+            padding: 25px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            margin-left: 25px;
+            font-weight: 500;
+            opacity: 0.85;
+        }
+
+        nav a:hover {
+            opacity: 1;
+        }
+
+        section {
+            padding: 60px 40px;
         }
 
         .container {
-            width: 300px;
-            margin: 100px auto;
-            padding: 20px;
-            background-color: white;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* ---------- Hero Section ---------- */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
             text-align: center;
-            border-radius: 8px;
         }
 
-        h1 {
-            color: #333;
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
         }
 
-        p {
-            color: #666;
+        .hero h2 {
+            font-size: 1.4rem;
+            font-weight: 400;
+            opacity: 0.9;
         }
 
-        button {
-            padding: 8px 16px;
-            border: none;
-            background-color: #4CAF50;
-            color: white;
-            border-radius: 4px;
-            cursor: pointer;
+        .hero p {
+            margin-top: 15px;
+            font-size: 1rem;
+            opacity: 0.85;
+            line-height: 1.6;
         }
 
-        button:hover {
-            background-color: #7d45a0;
-            block-size: 20%;
+        /* ---------- Info Section ---------- */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .info-grid h3 {
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .info-grid p {
+            opacity: 0.85;
+            line-height: 1.5;
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            text-align: center;
+            padding: 30px;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <div class="container">
-        <h1>Bell Pins Hospital</h1>
-        
-        <button>Touch me</button>
-    </div>
+    <!-- Header -->
+    <header>
+        <h2>Junia</h2>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="container">
+        <div class="hero glass">
+            <h1>Junia</h1>
+            <h2>Assistant Professor – CSE</h2>
+            <p>
+                Assistant Professor with 4 years of teaching experience at
+                Government College of Engineering, Tirunelveli.
+                Passionate about computer science education, research,
+                and mentoring students.
+            </p>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container">
+        <div class="info-grid">
+            <div class="glass">
+                <h3>Designation</h3>
+                <p>Assistant Professor<br>CSE Department</p>
+            </div>
+
+            <div class="glass">
+                <h3>Experience</h3>
+                <p>4 Years<br>Government College of Engineering, Tirunelveli</p>
+            </div>
+
+            <div class="glass">
+                <h3>Interests</h3>
+                <p>
+                    Teaching, Research,<br>
+                    Machine Learning,<br>
+                    Student Mentoring
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container">
+        <div class="glass">
+            <h3>Contact</h3>
+            <p>Email: junia@gmail.com</p>
+            <p>Phone: 98********</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Junia | Portfolio
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href'))
+                    .scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
 
 </body>
 </html>
